@@ -46,6 +46,13 @@ Through this project, I gained practical experience in working with Python, hand
 - Improve the dashboard interface.
 - Add options to filter and compare student results.
 
+## Sample Application Outputs
+
+- [View Student Dashboard](dashboard.png)
+- [View Subject-wise Analysis](subject_analysis.png)
+- [View Student Performance](student_performance.png)
+- [View Subject Distribution](subject_distribution.png)
+
 ## Author
 
 Harshini Telukuntla
